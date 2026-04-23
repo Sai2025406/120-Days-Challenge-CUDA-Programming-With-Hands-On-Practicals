@@ -1,0 +1,2 @@
+# 120-Days-Challenge-CUDA-Programming-With-Hands-On-Practicals
+A 120-day CUDA learning plan covering daily concepts, exercises, pitfalls, and references (including “Programming Massively Parallel Processors”). Features six capstone projects to solidify GPU parallel programming, memory management, and performance optimization skills. A structured, day-by-day plan to master NVIDIA CUDA programming over 120 days
